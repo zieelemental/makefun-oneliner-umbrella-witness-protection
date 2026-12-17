@@ -1,3 +1,7 @@
+// Revision (thinking_revised): kept the "In Witness Protection. From You."
+// line verbatim — taxi, borrowed-since-2022, and snapped-ribs grievances
+// reframed by the witness-protection twist naming who it hides from.
+//
 // The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the
 // Rain — entry for u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68
 //
